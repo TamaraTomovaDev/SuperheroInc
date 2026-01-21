@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Superhero Inc. – Team</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #d0d8f0; /* lichte achtergrond */
+            margin: 0;
+        }
+
+        /* Header */
+        header {
+            background-color: #a8d08d; /* lichtgroen */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            background-color: #007bff; /* blauwe knoppen */
+            padding: 8px 15px;
+            margin: 0 5px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #0056b3;
+        }
+
+        /* Layout: sectie + sidebar naast elkaar */
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        main {
+            flex: 3;
+        }
+
+        aside.sidebar {
+            flex: 1;
+            padding: 0; /* sidebar zonder kader of achtergrond */
+        }
+
+        /* Secties: beide hetzelfde uiterlijk */
+        section {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        a.button {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        a.button:hover {
+            background-color: #0056b3;
+        }
+
+        footer {
+            background-color: #a8d08d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Formulier: input en button dezelfde hoogte */
+        form label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        form input, form button {
+            width: 100%;
+            padding: 10px 15px; /* zelfde als button */
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        form button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        form button:hover {
+            background-color: #0056b3;
+        }
+
+        aside ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        aside ul li a {
+            color: #007bff;
+        }
+
+        /* Heldensectie */
+        .heroessection ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Superhero Inc. – Heldenteam</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="team.html">Ons team</a>
+        </nav>
+    </header>
+
+    <!-- Eerste main-sectie: sectie + sidebar -->
+    <div class="container">
+        <main>
+            <section>
+                <h2>Over ons team</h2>
+                <p>Het heldenteam van Superhero Inc. bestaat uit een zorgvuldig geselecteerde groep professionals met uitzonderlijke vaardigheden. Onze organisatie gelooft dat elke held, ongeacht zijn kracht of achtergrond, een unieke bijdrage kan leveren aan het beschermen van de samenleving.</p>
+                <p>Ons team werkt niet alleen samen tijdens missies, maar traint ook dagelijks om hun vaardigheden te verbeteren. We investeren in technologie, strategie en communicatie zodat elk teamlid klaar staat voor noodsituaties. Door teamwork en discipline creëren we een sterke basis die bijdraagt aan succesvolle operaties wereldwijd.</p>
+                <p>Daarnaast bieden we mentale ondersteuning en persoonlijke begeleiding, zodat elke held in balans blijft. Het is onze missie om een veilige, professionele en inspirerende omgeving te creëren waarin helden kunnen groeien.</p>
+                <a href="#" class="button">Lees meer over onze visie</a>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <h3>Inloggen</h3>
+            <form>
+                <label for="username">Gebruikersnaam:</label>
+                <input type="text" id="username" name="username">
+
+                <label for="password">Wachtwoord:</label>
+                <input type="password" id="password" name="password">
+
+                <button type="submit">Versturen</button>
+            </form>
+            <hr>
+            <h3>Gerelateerde links</h3>
+            <ul>
+                <li><a href="https://www.nasa.gov/missions/" target="_blank">Wereldwijde missies</a></li>
+                <li><a href="https://www.nasa.gov/learning-resources/" target="_blank">Trainingscentrum</a></li>
+                <li><a href="https://www.nasa.gov/careers/" target="_blank">Word een superheld</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <div class="container">
+    <!-- Tweede main-sectie: helden -->
+    <main>
+        <section class="heroessection">
+            <h2>Onze superhelden</h2>
+            <p>Ons team bestaat uit helden met uiteenlopende krachten: van snelheid tot energiecontrole, van stealth-technieken tot geavanceerde verdedigingstechnologie. Deze diversiteit maakt ons team geschikt voor elk type situatie, klein of groot.</p>
+            <ul>
+                <li><strong>Night Sentinel</strong> – expert in schaduwen en onzichtbare operaties.</li>
+                <li><strong>Solar Nova</strong> – zet zonnekracht om in licht en beschermende energie.</li>
+                <li><strong>Quantum Runner</strong> – supersnel en strategisch in reddingsoperaties.</li>
+                <li><strong>Echo Guardian</strong> – gebruikt geluidsgolven om vijanden te detecteren.</li>
+            </ul>
+            <a href="#" class="button">Ontmoet het volledige team</a>
+        </section>
+    </main>
+    </div>
+    
+    <footer>
+        © 2022 Superhero Inc. – Team pagina
+    </footer>
+</body>
+</html>
